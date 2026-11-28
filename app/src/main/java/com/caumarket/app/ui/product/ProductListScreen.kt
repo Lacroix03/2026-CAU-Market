@@ -82,7 +82,7 @@ fun ProductListScreen(
         containerColor = Color.White,
         topBar = {
             TopAppBar(
-                title = { Text("중앙대 캠퍼스 마켓", fontWeight = FontWeight.Bold) },
+                title = { Text("중당마켓", fontWeight = FontWeight.Bold) },
                 actions = {
                     IconButton(onClick = viewModel::loadProducts) {
                         Icon(Icons.Default.Refresh, contentDescription = "새로고침")

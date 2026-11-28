@@ -1,0 +1,50 @@
+{
+  "products": [
+    {
+      "title": "수학책",
+      "description": "이 물품은 중앙대 캠퍼스 마켓의 화면과 백엔드 기능을 검증하기 위해 만든 테스트용 수학 교재입니다. 사진 등록과 대표 이미지 변경, 제목과 설명 검색, 거래 상태 변경 및 채팅 연결을 확인하려고 작성했습니다. 실제 판매 물품이 아니며 설명과 상태는 시연을 위한 가상의 내용입니다.",
+      "price": 1000,
+      "category": "TEXTBOOK",
+      "condition": "GOOD",
+      "place": "LIBRARY",
+      "placeDetail": null,
+      "disposeBy": null,
+      "status": "SELLING",
+      "images": [
+        "images/math-1.jpg",
+        "images/math-2.jpg",
+        "images/math-3.jpg"
+      ]
+    },
+    {
+      "title": "축구공",
+      "description": "이 물품은 중앙대 캠퍼스 마켓의 이미지 등록과 거래 흐름을 확인하기 위한 테스트용 축구공입니다. 두 장의 사진을 순서대로 표시하고 카테고리별 목록과 설명 검색이 정상 동작하는지 살펴보기 위해 준비했습니다. 실제 판매나 배송은 이루어지지 않는 가상의 시연 데이터입니다.",
+      "price": 1000,
+      "category": "ETC",
+      "condition": "GOOD",
+      "place": "LIBRARY",
+      "placeDetail": null,
+      "disposeBy": null,
+      "status": "SELLING",
+      "images": [
+        "images/football-1.jpg",
+        "images/football-2.jpg"
+      ]
+    },
+    {
+      "title": "공학용계산기",
+      "description": "이 물품은 중앙대 캠퍼스 마켓 과제에서 상세 화면과 채팅 기능을 확인하기 위해 준비한 테스트용 공학용 계산기입니다. 사진 두 장의 표시 순서와 거래 상태, 희망 장소, 검색 결과 및 판매자 정보를 검증하는 목적으로 작성했습니다. 실제 거래를 위한 물품은 아닌 가상의 데이터입니다.",
+      "price": 1000,
+      "category": "ELECTRONICS",
+      "condition": "GOOD",
+      "place": "LIBRARY",
+      "placeDetail": null,
+      "disposeBy": null,
+      "status": "SELLING",
+      "images": [
+        "images/calculator-1.jpg",
+        "images/calculator-2.jpg"
+      ]
+    }
+  ]
+}

@@ -71,7 +71,7 @@ fun LoginScreen(
             }
 
             Spacer(Modifier.height(14.dp))
-            Text("중앙대 캠퍼스 마켓", style = MaterialTheme.typography.headlineSmall)
+            Text("중당마켓", style = MaterialTheme.typography.headlineSmall)
             Spacer(Modifier.height(4.dp))
             Text("우리 학교 학생끼리 하는 중고거래", style = MaterialTheme.typography.bodyMedium, color = TextSecondary)
             Spacer(Modifier.height(32.dp))
